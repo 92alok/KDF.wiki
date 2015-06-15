@@ -1,0 +1,3 @@
+# Biological Text Annotation and Disease Identification
+
+The project focuses on automatic annotation of biological data which can be further used to identify a particular disease.

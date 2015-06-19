@@ -1,4 +1,4 @@
-# Installiing the project
+# Installing the project
 1. Download the files from the GitHub folder
 2. Create a new project in your favorite IDE
 3. Put all the source code files inside the src folder
